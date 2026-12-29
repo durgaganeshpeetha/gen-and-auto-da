@@ -1,0 +1,10 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "dataset": "healthcare_dataset.csv",
+  "slices_processed": 10,
+  "errors": 0,
+  "signal_counts": {
+    "High Cost Risk": 9,
+    "Readmission Watch": 1
+  }
+}

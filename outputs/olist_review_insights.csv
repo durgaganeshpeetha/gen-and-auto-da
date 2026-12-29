@@ -1,0 +1,16 @@
+review_id,order_id,review_score,sentiment,aspect,refund_or_churn_risk,english_summary
+e64fb393e7b32834bb789ff8bb30750e,658677c97b385a9be170737859d3511b,5,Positive,Delivery,Low,The customer received the product well ahead of the scheduled deadline.
+f7c4243c7fe1938f181bec41a392bdeb,8e6bfb81e283fa7e4f11123a3fb894f1,5,Positive,Seller/Support,Low,"The customer praised the store for a safe and practical online shopping experience, wishing everyone a happy Easter."
+8670d52e15e00043ae7de4c01cc2fe06,b9bf720beb4ab3728760088589c62129,4,Neutral,Product Quality,Low,"The device is efficient, but the brand name received differs from the website listing and should be updated."
+4b49719c8a200003f700d3d986ea1a19,9d6f15f95d01e79bd1349cc208361f09,4,Positive,Product Quality,Low,"The customer reports minor lagging issues with the product, but considers it good overall given the price."
+3948b09f7c818e2d86c9a546758b2335,e51478e7e277a83743b6f9991dbfa3fb,5,Positive,Delivery,Low,"The customer is satisfied with the trustworthy seller, acceptable product quality, and early delivery."
+9314d6f9799f5bfba510cc7bcd468c01,0dacf04c5ad59fd5a0cc1faa07c34e39,2,Negative,Delivery,Medium,"The customer is disappointed because their delivery is delayed or missing, unlike their previous successful purchases."
+373cbeecea8286a2b66c97b1b157ec46,583174fbe37d3d5f0d6661be3aad1786,1,Negative,Other,High,"The customer left a 1-star review stating 'Péssimo', which translates to 'Terrible'."
+d21bbc789670eab777d27372ab9094cc,4fc44d78867142c627497b60a7e0228a,5,Positive,Seller/Support,Low,"The customer is extremely satisfied, rating the store a 10 out of 10."
+0e0190b9db53b689b285d3f3916f8441,79832b7cb59ac6f887088ffd686e1d5e,5,Positive,Seller/Support,Low,The customer expressed gratitude for the attention provided to them.
+fe3db7c069d694bab50cc43463f91608,2ca73e2ff9e3a186ad1e1ffb9b1d9c10,5,Positive,Delivery,Low,"The customer had an easy purchasing experience, received the item well ahead of schedule, and is currently using the product without any issues."
+e07eee7ad7666276bd8b27fbd83fd1ff,68b3cbc68e4cd1fe19bec35f1d3bb7ee,5,Positive,Product Quality,Low,"The customer is very satisfied with the watch, praising it for being both beautiful and affordable."
+2c5e27fc178bde7ac173c9c62c31b070,0ce9a24111d850192a933fcaab6fbad3,1,Negative,Product Quality,High,"The customer was very dissatisfied, stating they received something completely different from what was advertised."
+58044bca115705a48fe0e00a21390c54,68e55ca79d04a79f20d4bfc0146f4b66,1,Negative,Delivery,High,"The customer is upset because the delivery is past the promised deadline, unlike their previous online shopping experiences."
+c92cdd7dd544a01aa35137f901669cdf,37e7875cdce5a9e5b3a692971f370151,4,Positive,Delivery,Low,The customer received the product as expected and praised the seller for on-time delivery despite delays from other sellers.
+08c9d79ec0eba1d252e3f52f14b8e6a9,e029f708df3cc108b3264558771605c6,5,Positive,Product Quality,Low,The customer recommends the product.

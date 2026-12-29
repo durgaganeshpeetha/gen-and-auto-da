@@ -1,0 +1,11 @@
+slice,rows_in_slice,revenue_signal,primary_driver,recommended_action
+1,50,Strong Sales,Basket Size,Analyze the multi-item purchase patterns for Customer 17850 to identify cross-selling opportunities for home decor and gift items.
+2,50,Strong Sales,Basket Size,Analyze multi-item purchase patterns for Customer 17850 to identify cross-selling opportunities across home decor and mug categories.
+3,50,Strong Sales,Basket Size,Analyze high-quantity item purchases for customer 14688 to identify potential wholesale or bulk-buying trends.
+4,50,Cancellation Drag,Returns/Cancellations,Investigate the root cause for customer 15311's return of the flying ducks item to address potential product or description discrepancies.
+5,50,Strong Sales,Basket Size,Analyze cross-selling patterns for home decor and kitchenware items in international wholesale orders to optimize bundling strategies.
+6,50,Strong Sales,Basket Size,Analyze high-quantity hand warmer orders from Customer ID 13408 to identify potential wholesale patterns or bulk purchasing preferences.
+7,50,Strong Sales,Basket Size,Analyze repeat purchase patterns for customer 13448 to identify cross-selling opportunities for winter seasonal items like hand warmers and hot water bottles.
+8,50,Strong Sales,Basket Size,Analyze cross-selling patterns for high-frequency low-unit items like bath sponges and t-lights to optimize future bundling strategies.
+9,50,Strong Sales,Basket Size,Analyze repeat purchase rates for customers buying multi-item baking and party supply bundles to optimize cross-selling strategies.
+10,50,Strong Sales,Basket Size,Analyze cross-selling patterns for high-frequency items like T-light holders and doormats to optimize bundle promotions.

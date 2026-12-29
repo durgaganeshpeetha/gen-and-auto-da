@@ -1,0 +1,29 @@
+{
+  "file": "data\\raw\\sample_-_superstore.csv",
+  "rows": 10194,
+  "columns": 21,
+  "headers": [
+    "\ufeffRow ID",
+    "Order ID",
+    "Order Date",
+    "Ship Date",
+    "Ship Mode",
+    "Customer ID",
+    "Customer Name",
+    "Segment",
+    "Country/Region",
+    "City",
+    "State/Province",
+    "Postal Code",
+    "Region",
+    "Product ID",
+    "Category",
+    "Sub-Category",
+    "Product Name",
+    "Sales",
+    "Quantity",
+    "Discount",
+    "Profit"
+  ],
+  "null_counts": {}
+}

@@ -1,0 +1,11 @@
+slice,rows_in_slice,ops_signal,primary_driver,recommended_action
+1,25,High Cost Risk,Length of Stay,"Audit extended length of stay encounters exceeding 15 days, specifically reviewing resource utilization and discharge planning efficiency for chronic condition admissions."
+2,25,Readmission Watch,Length of Stay,Audit encounters with extended lengths of stay and abnormal test results to streamline discharge planning and reduce complication risks.
+3,25,High Cost Risk,Length of Stay,Audit extended lengths of stay for chronic condition admissions to identify utilization bottlenecks.
+4,25,High Cost Risk,Length of Stay,Audit extended inpatient stays and billing outliers for chronic conditions like arthritis and cancer.
+5,25,High Cost Risk,Length of Stay,"Audit extended length of stay encounters exceeding 20 days, specifically analyzing billing variance for high-acuity patients like Hunter McKay."
+6,25,High Cost Risk,Condition Mix,Audit high-billing chronic condition encounters for potential coding discrepancies or resource utilization outliers.
+7,25,High Cost Risk,Length of Stay,Audit extended lengths of stay for chronic condition encounters to optimize discharge planning protocols.
+8,25,High Cost Risk,Billing/Insurance,"Audit high-billing inpatient encounters exceeding $20,000 for coding accuracy and payer reimbursement alignment."
+9,25,High Cost Risk,Length of Stay,Audit extended length-of-stay encounters and evaluate billing discrepancies for chronic condition admissions exceeding 30 days.
+10,25,High Cost Risk,Length of Stay,Audit extended length of stay encounters for billing anomalies and care coordination delays.

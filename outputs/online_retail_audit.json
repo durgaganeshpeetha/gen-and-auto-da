@@ -1,0 +1,20 @@
+{
+  "file": "data\\raw\\online_retail.csv",
+  "rows": 541909,
+  "columns": 8,
+  "headers": [
+    "InvoiceNo",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "CustomerID",
+    "Country"
+  ],
+  "cancelled_invoice_rows": 9288,
+  "null_counts": {
+    "Description": 1454,
+    "CustomerID": 135080
+  }
+}

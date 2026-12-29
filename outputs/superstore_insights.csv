@@ -1,0 +1,11 @@
+slice,rows_in_slice,profit_signal,primary_driver,recommended_action
+1,25,Discount Leak,Discounting,Audit high-discount transactions exceeding 50% in the Central region to prevent severe negative margins on binder and storage items.
+2,25,Strong Segment,Category Mix,Maintain zero-discount policy on high-margin Office Supplies items like envelopes and binders to preserve profitability.
+3,25,Discount Leak,Discounting,Audit high-discount transactions in the Binders sub-category to prevent margin erosion.
+4,25,Discount Leak,Discounting,Audit sub-category pricing rules for furniture to eliminate margin erosion caused by 20 percent discounting on loss-making items.
+5,25,Strong Segment,Category Mix,Capitalize on healthy furniture margins with zero discounting by bundling high-value chairs and tables for targeted consumer promotions.
+6,25,Discount Leak,Discounting,Audit pricing thresholds in the Central region to prevent extreme discounts such as the 80% off observed on binder orders.
+7,25,Margin Risk,Discounting,Audit 20% discount thresholds on Office Supplies sub-categories in the East region to prevent negative margins.
+8,25,Strong Segment,Category Mix,Capitalize on high-margin Technology and Office Supplies items by maintaining current zero-discount pricing strategies across regional orders.
+9,25,Discount Leak,Discounting,Audit and cap discount thresholds for Furniture sub-categories like Tables to prevent negative margins.
+10,25,Discount Leak,Discounting,"Audit high-discount transactions in the South region, specifically restricting 50% discounts on Technology products to protect margins."

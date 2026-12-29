@@ -1,0 +1,11 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "dataset": "sample_-_superstore.csv",
+  "slices_processed": 10,
+  "errors": 0,
+  "signal_counts": {
+    "Discount Leak": 6,
+    "Strong Segment": 3,
+    "Margin Risk": 1
+  }
+}

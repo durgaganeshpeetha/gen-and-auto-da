@@ -1,0 +1,22 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "dataset": "olist_order_reviews_dataset.csv",
+  "rows_processed": 15,
+  "errors": 0,
+  "sentiment_counts": {
+    "Positive": 10,
+    "Neutral": 1,
+    "Negative": 4
+  },
+  "aspect_counts": {
+    "Delivery": 6,
+    "Seller/Support": 3,
+    "Product Quality": 5,
+    "Other": 1
+  },
+  "risk_counts": {
+    "Low": 11,
+    "Medium": 1,
+    "High": 3
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "dataset": "online_retail.csv",
+  "slices_processed": 10,
+  "errors": 0,
+  "signal_counts": {
+    "Strong Sales": 9,
+    "Cancellation Drag": 1
+  }
+}
