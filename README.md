@@ -16,6 +16,16 @@ Reproducible, native-Python data auditing and schema-validated LLM extraction pi
 | Online Retail | 541,909 rows; 9,288 `C`-prefixed cancellations flagged | `src/phase4_online_retail_pipeline.py` | `outputs/online_retail_audit.json`, `outputs/online_retail_insights.csv`, `outputs/online_retail_run_summary.json` |
 | Healthcare | 55,500 rows, 15 columns; cost-risk & readmission signals | `src/phase5_healthcare_pipeline.py` | `outputs/healthcare_audit.json`, `outputs/healthcare_insights.csv`, `outputs/healthcare_run_summary.json` |
 
+## Pipeline Walk-Through (Example: Online Retail)
+
+Each pipeline runs a deterministic 3-step contract from raw file to validated output:
+
+1. **Raw CSV Ingestion (`data/raw/`)**
+   - Streams `541,909` rows using Python's built-in `csv.DictReader`—avoiding `pandas`/`numpy` DLL blocks on restricted Windows machines.
+2. **Deterministic Audit (`outputs/online_retail_audit.json`)**
+   - Profiles row/column counts, missing values, and flags `9,288` `C`-prefixed cancellation rows alongside reference queries in `sql/`.
+3. **Schema-Validated LLM Extraction (`outputs/online_retail_insights.csv` & `_run_summary.json`)**
+   - Sends audited slices to **Google GenAI (Gemini)** with **Pydantic** validation so every output conforms to a strict schema before saving.
 ## How to Run
 1. Create and activate a virtual environment, then install `google-genai`, `pydantic`, and `python-dotenv`.
 2. Add `GEMINI_API_KEY=...` to `.env`.
